@@ -1,0 +1,32 @@
+# Dependencies and build output
+/node_modules/
+/dist/
+/dist-ssr/
+*.tsbuildinfo
+
+# Local environment and credentials
+.env
+.env.*
+*.local
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs
+logs/
+*.log
+
+# Editor and operating system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
