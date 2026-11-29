@@ -1,4 +1,5 @@
 import { Award, GraduationCap, MapPin } from 'lucide-react'
+import { ResumeLink } from '../components/ui/ResumeLink'
 import { Section } from '../components/ui/Section'
 import { certifications, education, experience, profile } from '../content/profile'
 import type { CredentialGroup } from '../content/profile'
@@ -124,13 +125,14 @@ export function Credentials({ copy, locale }: LocalizedSection) {
   )
 }
 
-export function Contact({ copy }: { copy: Copy }) {
+export function Contact({ copy, locale }: LocalizedSection) {
   return (
     <Section id="contact" title={copy.nav.contact}>
       <p className="section-intro">{copy.contact}</p>
       <p className="contact-location"><MapPin size={16} aria-hidden="true" />{copy.location}</p>
       <ul className="tags">
         {profile.contacts.map(({ label, href }) => <li key={href}><a className="button secondary" href={href}>{label}</a></li>)}
+        <li><ResumeLink locale={locale} label={copy.downloadCv} /></li>
       </ul>
     </Section>
   )

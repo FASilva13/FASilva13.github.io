@@ -42,6 +42,7 @@ export type Copy = {
   inProgress: string
   expected: string
   contact: string
+  downloadCv: string
   skillLabels: Partial<Record<Skill, string>>
   skillGroups: Record<SkillGroup, string>
   moreProjects: string

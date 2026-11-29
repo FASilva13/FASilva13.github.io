@@ -69,6 +69,7 @@ export const en = {
   dashboardPreview: "Looker Studio preview · Public demo data",
   features: "Project features",
   pendingRepository: 'Repository coming soon', repository: "View Repository", backToTop: 'Back to top',
+  downloadCv: 'Download CV',
   contact: 'I’m interested in opportunities in Data Engineering and Analytics Engineering.',
   skillGroups: {
     "development": "Programming & Query Languages",

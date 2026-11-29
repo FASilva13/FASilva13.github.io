@@ -20,13 +20,13 @@ export default function App({ locale }: { locale: Locale }) {
     <>
       <Header copy={copy} locale={locale} />
       <main id="main" className="shell" tabIndex={-1}>
-        <Home copy={copy} />
+        <Home copy={copy} locale={locale} />
         <About copy={copy} />
         <Experience copy={copy} locale={locale} />
         <Projects copy={copy} />
         <Skills copy={copy} />
         <Credentials copy={copy} locale={locale} />
-        <Contact copy={copy} />
+        <Contact copy={copy} locale={locale} />
       </main>
       <Footer copy={copy} />
     </>

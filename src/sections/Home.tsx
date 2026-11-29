@@ -1,11 +1,12 @@
 import { ChartNoAxesCombined, Database, Layers3, Plug } from 'lucide-react'
 import { Architecture } from '../components/ui/Architecture'
+import { ResumeLink } from '../components/ui/ResumeLink'
 import { profile } from '../content/profile'
-import type { Copy } from '../content/types'
+import type { Copy, Locale } from '../content/types'
 
 const flowIcons = [Plug, Layers3, Database, ChartNoAxesCombined]
 
-export function Home({ copy }: { copy: Copy }) {
+export function Home({ copy, locale }: { copy: Copy; locale: Locale }) {
   return (
     <section id="home" tabIndex={-1} aria-labelledby="headline" className="hero">
       <div>
@@ -15,6 +16,7 @@ export function Home({ copy }: { copy: Copy }) {
         <div className="flex flex-wrap gap-3">
           <a className="button primary" href="#projects">{copy.viewProjects}</a>
           <a className="button secondary" href="#experience">{copy.nav.experience}</a>
+          <ResumeLink locale={locale} label={copy.downloadCv} />
         </div>
         <div className="hero-stack">
           <p className="caption">{copy.coreTechnologies}</p>

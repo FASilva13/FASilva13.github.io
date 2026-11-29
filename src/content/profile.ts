@@ -1,9 +1,15 @@
+import type { Locale } from './types'
+
 export const profile = {
   name: 'Fernando Alves da Silva',
   professionalName: 'Fernando Silva',
   initials: 'FS',
   role: 'Senior BI Analyst',
   technologies: ['Google Cloud', 'BigQuery', 'Python', 'SQL'],
+  resumes: {
+    en: 'https://docs.google.com/document/d/1QvtzeX7QYglsajbtBQLxe5E4UTpv5Q9vKSu3W2GiVAI/export?format=pdf',
+    'pt-BR': 'https://docs.google.com/document/d/1ThupXu8TYjWce535CfEZb1YORs5mH-IuwqV6lck1Nf8/export?format=pdf',
+  } satisfies Record<Locale, string>,
   contacts: [
     { label: 'GitHub', href: 'https://github.com/FASilva13' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/xfernandosilva/' },

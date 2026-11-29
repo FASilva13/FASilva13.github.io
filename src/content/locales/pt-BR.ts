@@ -69,6 +69,7 @@ export const ptBR = {
   dashboardPreview: "Prévia do Looker Studio · Dados públicos de demonstração",
   features: "Funcionalidades do projeto",
   pendingRepository: 'Repositório em breve', repository: "Ver repositório", backToTop: 'Voltar ao início',
+  downloadCv: 'Baixar currículo',
   contact: 'Tenho interesse em oportunidades em Data Engineering e Analytics Engineering.',
   skillGroups: {
     "development": "Programação e linguagens de consulta",

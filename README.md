@@ -42,6 +42,10 @@ O build gera `dist/index.html`, `dist/pt-br/index.html` e os assets estáticos. 
 
 O projeto em destaque é o [E-commerce Data Pipeline](https://github.com/FASilva13/ecommerce-data). A captura do Looker Studio vem do repositório do projeto e mostra dados públicos de demonstração. Mantenha os fatos profissionais e os links alinhados entre os dois idiomas, conforme as diretrizes em [AGENTS.md](AGENTS.md).
 
+## Currículos
+
+Os currículos em português e inglês são mantidos no Google Docs, a fonte oficial. Os botões na Home e em Contato usam o link de exportação direta em PDF do idioma ativo, configurado em `src/content/profile.ts`. As alterações feitas no documento aparecem nos próximos downloads. Nenhum PDF é armazenado no repositório.
+
 ## GitHub Pages
 
 O repositório previsto é um site de usuário do GitHub Pages. A base do Vite é `/`, e o workflow usa explicitamente essa base na compilação. Quando a publicação for autorizada, selecione **GitHub Actions** em **Settings → Pages** e acione manualmente **Deploy to GitHub Pages**. O workflow instala as dependências pelo lockfile, executa lint e build, prepara o artefato `dist/` e publica no ambiente `github-pages`. O evento de push não aciona este workflow.
