@@ -1,22 +1,15 @@
-import { Award, GraduationCap, MapPin } from 'lucide-react'
+import { GraduationCap, MapPin } from 'lucide-react'
 import { ResumeLink } from '../components/ui/ResumeLink'
 import { Section } from '../components/ui/Section'
-import { certifications, education, experience, profile } from '../content/profile'
-import type { CredentialGroup } from '../content/profile'
+import { CredentialCard } from '../components/ui/CredentialCard'
+import { DateLabel } from '../components/ui/DateLabel'
+import { additionalCourses, primaryCredential, skillBadges } from '../content/credentials'
+import { education, experience, profile } from '../content/profile'
 import { skills } from '../content/skills'
 import type { SkillGroup } from '../content/skills'
 import type { Copy, Locale } from '../content/types'
 
 type LocalizedSection = { copy: Copy; locale: Locale }
-
-function DateLabel({ value, locale }: { value: string; locale: Locale }) {
-  const label = value.length === 4
-    ? value
-    : new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
-      new Date(value + '-01T00:00:00Z'),
-    )
-  return <time dateTime={value}>{label}</time>
-}
 
 export function About({ copy }: { copy: Copy }) {
   return (
@@ -92,19 +85,19 @@ export function Skills({ copy }: { copy: Copy }) {
 
 export function Credentials({ copy, locale }: LocalizedSection) {
   return (
-    <div className="credentials">
+    <>
       <Section id="certifications" title={copy.nav.certifications}>
-        <div className="profile-records">
-          {(Object.keys(certifications) as CredentialGroup[]).map((group) => (
-            <div className="record" key={group}>
-              <Award size={19} className="record-icon" aria-hidden="true" />
-              <div>
-                <h3>{copy.credentialGroups[group]}</h3>
-                <ul>{certifications[group].map((name) => <li key={name}>{name}</li>)}</ul>
-              </div>
-            </div>
+        <CredentialCard credential={primaryCredential} copy={copy} locale={locale} featured />
+        <h3 className="credential-group-title">{copy.credentialGroups.badges}</h3>
+        <div className="credential-grid">
+          {skillBadges.map((credential) => (
+            <CredentialCard key={credential.verificationUrl} credential={credential} copy={copy} locale={locale} />
           ))}
         </div>
+        <h3 className="credential-group-title">{copy.credentialGroups.courses}</h3>
+        <ul className="credential-courses">
+          {additionalCourses.map(({ name, language }) => <li key={name} lang={language}>{name}</li>)}
+        </ul>
       </Section>
       <Section id="education" title={copy.nav.education}>
         <ul className="profile-records">
@@ -121,7 +114,7 @@ export function Credentials({ copy, locale }: LocalizedSection) {
           ))}
         </ul>
       </Section>
-    </div>
+    </>
   )
 }
 

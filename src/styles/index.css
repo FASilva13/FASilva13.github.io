@@ -74,7 +74,19 @@ h1 span { display: block; color: var(--accent-text); }
 .section { border-top: 1px solid var(--border); padding-block: clamp(1.85rem, 4vw, 3.25rem); }
 h2 { font-size: clamp(1.45rem, 3vw, 2.15rem); font-weight: 650; line-height: 1.16; letter-spacing: -.035em; margin-bottom: .85rem; }
 h3, .project-card h4 { font-size: 1.12rem; font-weight: 650; letter-spacing: -.02em; line-height: 1.35; }
-.credentials { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.credential-card { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: clamp(.75rem, 2.5vw, 1.4rem); padding: clamp(.85rem, 2.5vw, 1.35rem); border: 1px solid var(--border); border-radius: .8rem; background: var(--panel); }
+.credential-featured { border-top: 2px solid var(--accent); padding: clamp(1rem, 3vw, 1.65rem); }
+.credential-featured h3 { font-size: clamp(1.15rem, 2.6vw, 1.65rem); }
+.credential-info h4 { font-weight: 650; line-height: 1.35; }
+.credential-info .caption { margin-bottom: .3rem; }
+.credential-image { width: clamp(3.5rem, 8vw, 6.25rem); height: auto; aspect-ratio: 1; object-fit: contain; }
+.credential-featured .credential-image { width: clamp(4rem, 12vw, 8.5rem); }
+.credential-meta { color: var(--muted); font-size: .875rem; margin-top: .25rem; }
+.credential-info .button { margin-top: .65rem; }
+.credential-group-title { margin-block: 1.25rem .55rem; }
+.credential-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.credential-courses { display: grid; gap: .2rem; padding-left: 1.1rem; color: var(--muted); list-style: disc; }
+.credential-courses li::marker { color: var(--accent); }
 .panel { padding: 1.2rem; }
 .record { display: flex; align-items: flex-start; gap: .9rem; }
 .record p { color: var(--muted); }
@@ -186,9 +198,8 @@ h3, .project-card h4 { font-size: 1.12rem; font-weight: 650; letter-spacing: -.0
   .project-grid, .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 40rem) {
-  .hero, .project-grid, .credentials, .timeline-entry, .skill-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero, .project-grid, .credential-grid, .timeline-entry, .skill-grid { grid-template-columns: minmax(0, 1fr); }
   .diagram-hero { padding-left: 1rem; }
-  .credentials { gap: 0; }
   .footer-inner { align-items: flex-start; flex-direction: column; }
 }
 @media (max-width: 22rem) {

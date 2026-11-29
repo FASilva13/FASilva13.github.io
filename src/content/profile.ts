@@ -43,13 +43,6 @@ export const experience: { company: string; roles: Role[] }[] = [
   },
 ]
 
-export const certifications = {
-  professional: ['Google Cloud Data Analytics Certificate'],
-  badges: ['Build a Data Warehouse with BigQuery', 'Derive Insights from BigQuery Data'],
-  courses: ['Foundations: Data, Data, Everywhere', 'O poder da narrativa: como visualizar dados na nuvem'],
-} as const
-
-export type CredentialGroup = keyof typeof certifications
 export type EducationId = 'univesp' | 'usf'
 
 export const education: { id: EducationId; institution: string; start: string; end: string; inProgress?: boolean }[] = [

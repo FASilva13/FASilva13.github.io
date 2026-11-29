@@ -86,6 +86,9 @@ export const en = {
     "badges": "Google Cloud Skill Badges",
     "courses": "Additional Courses"
   },
+  credentialTypes: { validation: 'Validation' },
+  credentialLevels: { foundational: 'Foundational', intermediate: 'Intermediate' },
+  verifyCredential: 'Verify on Credly',
   programs: {
     "univesp": "Bachelor's Degree in Data Science",
     "usf": "Systems Analysis and Development"

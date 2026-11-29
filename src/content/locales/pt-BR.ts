@@ -86,6 +86,9 @@ export const ptBR = {
     "badges": "Selos de competência da Google Cloud",
     "courses": "Cursos complementares"
   },
+  credentialTypes: { validation: 'Validação' },
+  credentialLevels: { foundational: 'Fundamental', intermediate: 'Intermediário' },
+  verifyCredential: 'Verificar no Credly',
   programs: {
     "univesp": "Bacharelado em Ciência de Dados",
     "usf": "Análise e Desenvolvimento de Sistemas"

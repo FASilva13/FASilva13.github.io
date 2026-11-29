@@ -33,7 +33,8 @@ O build gera `dist/index.html`, `dist/pt-br/index.html` e os assets estáticos. 
 
 | Arquivo ou diretório | Conteúdo |
 | --- | --- |
-| `src/content/profile.ts` | Perfil público, experiência, formação, credenciais e contatos |
+| `src/content/profile.ts` | Perfil público, experiência, formação, currículos e contatos |
+| `src/content/credentials.ts` | Credenciais verificáveis no Credly e cursos complementares |
 | `src/content/skills.ts` | Competências profissionais e tecnologias em aprendizado |
 | `src/content/projects.ts` | Projeto publicado, seis projetos planejados e links confirmados |
 | `src/content/locales/` | Textos de interface, conteúdo profissional e detalhes dos projetos em EN e PT-BR |

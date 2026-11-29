@@ -1,4 +1,5 @@
-import type { CredentialGroup, EducationId, RoleId } from './profile'
+import type { Credential } from './credentials'
+import type { EducationId, RoleId } from './profile'
 import type { Skill, SkillGroup } from './skills'
 
 export type Locale = 'en' | 'pt-BR'
@@ -37,7 +38,10 @@ export type Copy = {
   pendingRepository: string
   repository: string
   backToTop: string
-  credentialGroups: Record<CredentialGroup, string>
+  credentialGroups: Record<Credential['category'] | 'courses', string>
+  credentialTypes: Record<Credential['type'], string>
+  credentialLevels: Record<Credential['level'], string>
+  verifyCredential: string
   programs: Record<EducationId, string>
   inProgress: string
   expected: string
