@@ -1,5 +1,5 @@
 import type { Credential } from './credentials'
-import type { EducationId, RoleId } from './profile'
+import type { EducationId, RoleId, SpokenLanguage } from './profile'
 import type { Skill, SkillGroup } from './skills'
 
 export type Locale = 'en' | 'pt-BR'
@@ -43,6 +43,10 @@ export type Copy = {
   credentialLevels: Record<Credential['level'], string>
   verifyCredential: string
   programs: Record<EducationId, string>
+  languages: {
+    title: string
+    items: Record<SpokenLanguage, { name: string; proficiency: string; detail?: string }>
+  }
   inProgress: string
   expected: string
   contact: string

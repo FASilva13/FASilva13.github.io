@@ -89,6 +89,17 @@ export const ptBR = {
   credentialTypes: { validation: 'Validação' },
   credentialLevels: { foundational: 'Fundamental', intermediate: 'Intermediário' },
   verifyCredential: 'Verificar no Credly',
+  languages: {
+    title: 'Idiomas',
+    items: {
+      pt: { name: 'Português', proficiency: 'Nativo' },
+      es: {
+        name: 'Espanhol',
+        proficiency: 'Intermediário — Comunicação profissional',
+        detail: 'Boa comunicação verbal com equipes da América Latina, especialmente do Chile.',
+      },
+    },
+  },
   programs: {
     "univesp": "Bacharelado em Ciência de Dados",
     "usf": "Análise e Desenvolvimento de Sistemas"

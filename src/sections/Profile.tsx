@@ -9,6 +9,8 @@ import { skills } from '../content/skills'
 import type { SkillGroup } from '../content/skills'
 import type { Copy, Locale } from '../content/types'
 
+import { Languages } from './Languages'
+
 type LocalizedSection = { copy: Copy; locale: Locale }
 
 export function About({ copy }: { copy: Copy }) {
@@ -113,6 +115,7 @@ export function Credentials({ copy, locale }: LocalizedSection) {
             </li>
           ))}
         </ul>
+        <Languages copy={copy.languages} />
       </Section>
     </>
   )

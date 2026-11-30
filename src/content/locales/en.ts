@@ -89,6 +89,17 @@ export const en = {
   credentialTypes: { validation: 'Validation' },
   credentialLevels: { foundational: 'Foundational', intermediate: 'Intermediate' },
   verifyCredential: 'Verify on Credly',
+  languages: {
+    title: 'Languages',
+    items: {
+      pt: { name: 'Portuguese', proficiency: 'Native proficiency' },
+      es: {
+        name: 'Spanish',
+        proficiency: 'Intermediate — Professional communication',
+        detail: 'Strong verbal communication with Latin American teams, especially in Chile.',
+      },
+    },
+  },
   programs: {
     "univesp": "Bachelor's Degree in Data Science",
     "usf": "Systems Analysis and Development"

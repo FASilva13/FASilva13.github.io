@@ -43,6 +43,9 @@ export const experience: { company: string; roles: Role[] }[] = [
   },
 ]
 
+export const spokenLanguages = ['pt', 'es'] as const
+export type SpokenLanguage = (typeof spokenLanguages)[number]
+
 export type EducationId = 'univesp' | 'usf'
 
 export const education: { id: EducationId; institution: string; start: string; end: string; inProgress?: boolean }[] = [
